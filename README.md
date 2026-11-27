@@ -40,6 +40,8 @@ Abre el notebook y ejecuta las celdas secuencialmente.
 * Guía breve de reproducción
 Clona este repositorio en tu máquina local:
 (https://github.com/pabitiacc-ux/connectatel_analysis/edit/main/README.md)
+Ruta del proyecto
+https://github.com/pabitiacc-ux/connectatel_analysis/S7 Version-Estudiante-Project-ConnectaTel_final.ipynb)
 
 Confirma que los archivos plans.csv, users_latam.csv y usage.csv estén en la carpeta de datos esperada por el notebook.
 
